@@ -25,8 +25,6 @@ Endereço base: `https://generativelanguage.googleapis.com`. As listas de modelo
 3. Gere uma chave em https://aistudio.google.com/apikey e cole no campo do topo da página.
 4. Clique em **Salvar na sessão** e depois em **Testar conexão**.
 
-Versão publicada: https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/
-
 ## Chave da API
 
 A chave não é versionada nem fica no código: o usuário a digita na página, e ela fica apenas em `sessionStorage` (é apagada ao fechar a aba ou em **Limpar chave**). Se guardar a chave em um arquivo local (`chaves-teste.txt`), ele já está no `.gitignore`.
