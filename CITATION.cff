@@ -1,9 +1,7 @@
 cff-version: 1.2.0
 message: Please cite this software using these metadata.
-# title: Sigla/Nome + descrição curta (até 80 caracteres)
 title: "Revisor B3 - Análise fundamentalista de ações da B3 com IA"
-# abstract: Descrição completa do projeto (até 500 caracteres)
-abstract: "Aplicação web educacional de apoio à análise fundamentalista de ações da B3. A partir de indicadores digitados ou lidos de um print por IA de visão, calcula Preço Teto (método Bazin/Barsi), margem de segurança, P/VP e P/L, atribui selos automáticos e gera um parecer em texto e um resumo em áudio. Usa HTML, CSS e JavaScript puro e a Gemini API, com controles éticos: aviso de isenção, bloqueio de dados pessoais, recusa de pedidos fora do escopo e revisão humana."
+abstract: "Aplicação web educacional de apoio à análise fundamentalista de ações da B3."
 authors:
   - family-names: Salgado
     given-names: Gabriel Souza
