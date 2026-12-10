@@ -1,15 +1,16 @@
 cff-version: 1.2.0
 message: Please cite this software using these metadata.
-# title: "Revisor B3 - Análise fundamentalista de ações da B3 com IA"
-# abstract: "Aplicação web educacional de apoio à análise fundamentalista de ações da B3.
+# title: Sigla/Nome + descrição curta (até 80 caracteres)
+title: "Revisor B3 - Análise fundamentalista de ações da B3 com IA"
+# abstract: Descrição completa do projeto (até 500 caracteres)
+abstract: "Aplicação web educacional de apoio à análise fundamentalista de ações da B3. A partir de indicadores digitados ou lidos de um print por IA de visão, calcula Preço Teto (método Bazin/Barsi), margem de segurança, P/VP e P/L, atribui selos automáticos e gera um parecer em texto e um resumo em áudio. Usa HTML, CSS e JavaScript puro e a Gemini API, com controles éticos: aviso de isenção, bloqueio de dados pessoais, recusa de pedidos fora do escopo e revisão humana."
 authors:
   - family-names: Salgado
-    given-names: Gabriel souza
+    given-names: Gabriel Souza
   - name-suffix: Professor
     affiliation: PUC Minas
     family-names: Almeida
     given-names: Sandro Jerônimo de
-
 keywords:
   - análise fundamentalista
   - inteligência artificial
@@ -19,4 +20,4 @@ repository-code: https://github.com/ICEI-PUC-Minas-EC-TI/revisor-fundamentalista
 license: CC-BY-4.0
 version: 1.0.0
 # date-released: data da entrega final, no formato AAAA-MM-DD
-date-released: 2026-12-9
+date-released: 2026-12-09
